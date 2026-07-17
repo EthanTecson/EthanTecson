@@ -2,7 +2,7 @@
 <u></u>
 | Coding👨🏻‍💻 | Lifting🏋🏻 | Golf⛳️ | 
 <u></u>
-<p style="text-align: center;"> I am a fourth-year at Denison University majoring in Computer Science looking to to become the best software engineer I can be! </p>
+<p style="text-align: center;"> I'm an entry level software engineer at J.P. Morgan Chase working under security controls. I graduated from Denison University with a B.A. in Computer Science looking to to become the best software engineer I can be! </p>
 
 Get in touch with me: 
 
